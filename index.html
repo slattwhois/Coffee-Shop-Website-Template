@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coffea — Free responsive coffee shop</title>
+  <meta name="description" content="Coffea coffee shop: special coffee, desserts and the best coffee beans in the city.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&family=Playfair+Display:wght@400;600;700&family=Poppins:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+  <header class="hero">
+    <img class="hero__bg" src="img/hero.webp" alt="Cup of latte with a heart surrounded by coffee beans" width="1600" height="830" fetchpriority="high">
+    <div class="hero__inner">
+      <div class="topbar">
+        <a class="logo" href="#">coffea</a>
+        <button class="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span></button>
+        <nav class="nav" id="nav" aria-label="Main">
+          <ul>
+            <li><a href="#">Home</a></li><li><a href="#coffee">Coffee</a></li><li><a href="#dessert">Bakery</a></li><li><a href="#">Shop</a></li><li><a href="#">About</a></li><li><a href="#">Login</a></li>
+          </ul>
+        </nav>
+        <button class="search" type="button" aria-label="Search"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M16 16l4 4"/></svg></button>
+      </div>
+      <div class="hero__content">
+        <p class="hero__kicker">Welcome</p>
+        <h1 class="hero__title">We serve the richest coffee in the city!</h1>
+        <p class="hero__text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor</p>
+        <a class="btn btn--light" href="#">Order Now</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="categories" aria-label="Categories">
+      <ul class="categories__list">
+        <li><a class="cat" href="#"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 9h12v6a5 5 0 0 1-5 5H10a5 5 0 0 1-5-5zM17 10h1.5a2.5 2.5 0 0 1 0 5H17M8 3v3M12 3v3"/></svg><span>Hot Coffee</span></a></li>
+        <li><a class="cat" href="#"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 7h10l-1 13H8zM6 7h12M9 4h6l1 3M12 4V2"/></svg><span>Cold Coffee</span></a></li>
+        <li><a class="cat" href="#"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 8h12l-1.5 12h-9zM5 5h14v3H5zM6.5 12h11"/></svg><span>Cup Coffee</span></a></li>
+        <li><a class="cat" href="#"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 11h16v8H4zM6 11V8h12v3M12 8V5M9 15h6"/></svg><span>Dessert</span></a></li>
+      </ul>
+    </section>
+
+    <section class="section" aria-labelledby="coffee">
+      <h2 class="section__title" id="coffee">Our special coffee</h2>
+      <div class="slider">
+        <button class="slider__arrow" type="button" aria-label="Previous"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
+        <ul class="cards">
+        <li class="card">
+          <article>
+            <div class="card__media">
+              <img src="img/coffee-1.webp" alt="White espresso cup with a heart on a blue saucer" width="576" height="640" loading="lazy">
+              <button class="card__fav" type="button" aria-label="Add to favourites"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12.1 18.55 12 18.65l-.1-.1C7.14 14.24 4 11.39 4 8.5 4 6.5 5.5 5 7.5 5c1.54 0 3.04.99 3.57 2.36h1.87C13.46 5.99 14.96 5 16.5 5 18.5 5 20 6.5 20 8.5c0 2.89-3.14 5.74-7.9 10.05M16.5 3c-1.74 0-3.41.81-4.5 2.08C10.91 3.81 9.24 3 7.5 3 4.42 3 2 5.41 2 8.5c0 3.77 3.4 6.86 8.55 11.53L12 21.35l1.45-1.32C18.6 15.36 22 12.27 22 8.5 22 5.41 19.58 3 16.5 3"/></svg></button>
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Lungo coffee</h3>
+              <p class="card__text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+              <div class="card__row"><span class="card__price">Rs. 200</span><a class="btn btn--maroon btn--sm" href="#">Order Now</a></div>
+            </div>
+          </article>
+        </li>
+        <li class="card">
+          <article>
+            <div class="card__media">
+              <img src="img/coffee-2.webp" alt="Black coffee in a white cup on a wooden tray with green leaves" width="576" height="640" loading="lazy">
+              <button class="card__fav" type="button" aria-label="Add to favourites"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12.1 18.55 12 18.65l-.1-.1C7.14 14.24 4 11.39 4 8.5 4 6.5 5.5 5 7.5 5c1.54 0 3.04.99 3.57 2.36h1.87C13.46 5.99 14.96 5 16.5 5 18.5 5 20 6.5 20 8.5c0 2.89-3.14 5.74-7.9 10.05M16.5 3c-1.74 0-3.41.81-4.5 2.08C10.91 3.81 9.24 3 7.5 3 4.42 3 2 5.41 2 8.5c0 3.77 3.4 6.86 8.55 11.53L12 21.35l1.45-1.32C18.6 15.36 22 12.27 22 8.5 22 5.41 19.58 3 16.5 3"/></svg></button>
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Lungo coffee</h3>
+              <p class="card__text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+              <div class="card__row"><span class="card__price">Rs. 200</span><a class="btn btn--maroon btn--sm" href="#">Order Now</a></div>
+            </div>
+          </article>
+        </li>
+        <li class="card">
+          <article>
+            <div class="card__media">
+              <img src="img/coffee-3.webp" alt="Latte with heart art in a brown cup on a wooden table" width="576" height="640" loading="lazy">
+              <button class="card__fav" type="button" aria-label="Add to favourites"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12.1 18.55 12 18.65l-.1-.1C7.14 14.24 4 11.39 4 8.5 4 6.5 5.5 5 7.5 5c1.54 0 3.04.99 3.57 2.36h1.87C13.46 5.99 14.96 5 16.5 5 18.5 5 20 6.5 20 8.5c0 2.89-3.14 5.74-7.9 10.05M16.5 3c-1.74 0-3.41.81-4.5 2.08C10.91 3.81 9.24 3 7.5 3 4.42 3 2 5.41 2 8.5c0 3.77 3.4 6.86 8.55 11.53L12 21.35l1.45-1.32C18.6 15.36 22 12.27 22 8.5 22 5.41 19.58 3 16.5 3"/></svg></button>
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Lungo coffee</h3>
+              <p class="card__text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+              <div class="card__row"><span class="card__price">Rs. 200</span><a class="btn btn--maroon btn--sm" href="#">Order Now</a></div>
+            </div>
+          </article>
+        </li>
+        <li class="card">
+          <article>
+            <div class="card__media">
+              <img src="img/coffee-4.webp" alt="Latte with tulip art in a white cup on a dark table" width="576" height="640" loading="lazy">
+              <button class="card__fav" type="button" aria-label="Add to favourites"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12.1 18.55 12 18.65l-.1-.1C7.14 14.24 4 11.39 4 8.5 4 6.5 5.5 5 7.5 5c1.54 0 3.04.99 3.57 2.36h1.87C13.46 5.99 14.96 5 16.5 5 18.5 5 20 6.5 20 8.5c0 2.89-3.14 5.74-7.9 10.05M16.5 3c-1.74 0-3.41.81-4.5 2.08C10.91 3.81 9.24 3 7.5 3 4.42 3 2 5.41 2 8.5c0 3.77 3.4 6.86 8.55 11.53L12 21.35l1.45-1.32C18.6 15.36 22 12.27 22 8.5 22 5.41 19.58 3 16.5 3"/></svg></button>
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Lungo coffee</h3>
+              <p class="card__text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+              <div class="card__row"><span class="card__price">Rs. 200</span><a class="btn btn--maroon btn--sm" href="#">Order Now</a></div>
+            </div>
+          </article>
+        </li>
+        </ul>
+        <button class="slider__arrow" type="button" aria-label="Next"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="dessert">
+      <h2 class="section__title" id="dessert">Our special dessert</h2>
+      <div class="slider">
+        <button class="slider__arrow" type="button" aria-label="Previous"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
+        <ul class="cards">
+        <li class="card">
+          <article>
+            <div class="card__media">
+              <img src="img/dessert-1.webp" alt="Two cups of latte with leaf art on a round table among plants" width="576" height="640" loading="lazy">
+              <button class="card__fav" type="button" aria-label="Add to favourites"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12.1 18.55 12 18.65l-.1-.1C7.14 14.24 4 11.39 4 8.5 4 6.5 5.5 5 7.5 5c1.54 0 3.04.99 3.57 2.36h1.87C13.46 5.99 14.96 5 16.5 5 18.5 5 20 6.5 20 8.5c0 2.89-3.14 5.74-7.9 10.05M16.5 3c-1.74 0-3.41.81-4.5 2.08C10.91 3.81 9.24 3 7.5 3 4.42 3 2 5.41 2 8.5c0 3.77 3.4 6.86 8.55 11.53L12 21.35l1.45-1.32C18.6 15.36 22 12.27 22 8.5 22 5.41 19.58 3 16.5 3"/></svg></button>
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Lungo coffee</h3>
+              <p class="card__text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+              <div class="card__row"><span class="card__price">Rs. 200</span><a class="btn btn--maroon btn--sm" href="#">Order Now</a></div>
+            </div>
+          </article>
+        </li>
+        <li class="card">
+          <article>
+            <div class="card__media">
+              <img src="img/dessert-2.webp" alt="Top view of a latte with leaf art on a rustic round table" width="576" height="640" loading="lazy">
+              <button class="card__fav" type="button" aria-label="Add to favourites"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12.1 18.55 12 18.65l-.1-.1C7.14 14.24 4 11.39 4 8.5 4 6.5 5.5 5 7.5 5c1.54 0 3.04.99 3.57 2.36h1.87C13.46 5.99 14.96 5 16.5 5 18.5 5 20 6.5 20 8.5c0 2.89-3.14 5.74-7.9 10.05M16.5 3c-1.74 0-3.41.81-4.5 2.08C10.91 3.81 9.24 3 7.5 3 4.42 3 2 5.41 2 8.5c0 3.77 3.4 6.86 8.55 11.53L12 21.35l1.45-1.32C18.6 15.36 22 12.27 22 8.5 22 5.41 19.58 3 16.5 3"/></svg></button>
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Lungo coffee</h3>
+              <p class="card__text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+              <div class="card__row"><span class="card__price">Rs. 200</span><a class="btn btn--maroon btn--sm" href="#">Order Now</a></div>
+            </div>
+          </article>
+        </li>
+        <li class="card">
+          <article>
+            <div class="card__media">
+              <img src="img/dessert-3.webp" alt="Top view of a latte with heart art on a dark blue background" width="576" height="640" loading="lazy">
+              <button class="card__fav" type="button" aria-label="Add to favourites"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12.1 18.55 12 18.65l-.1-.1C7.14 14.24 4 11.39 4 8.5 4 6.5 5.5 5 7.5 5c1.54 0 3.04.99 3.57 2.36h1.87C13.46 5.99 14.96 5 16.5 5 18.5 5 20 6.5 20 8.5c0 2.89-3.14 5.74-7.9 10.05M16.5 3c-1.74 0-3.41.81-4.5 2.08C10.91 3.81 9.24 3 7.5 3 4.42 3 2 5.41 2 8.5c0 3.77 3.4 6.86 8.55 11.53L12 21.35l1.45-1.32C18.6 15.36 22 12.27 22 8.5 22 5.41 19.58 3 16.5 3"/></svg></button>
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Lungo coffee</h3>
+              <p class="card__text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+              <div class="card__row"><span class="card__price">Rs. 200</span><a class="btn btn--maroon btn--sm" href="#">Order Now</a></div>
+            </div>
+          </article>
+        </li>
+        <li class="card">
+          <article>
+            <div class="card__media">
+              <img src="img/dessert-4.webp" alt="Latte with leaf art in a white cup on a light wooden table" width="576" height="640" loading="lazy">
+              <button class="card__fav" type="button" aria-label="Add to favourites"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12.1 18.55 12 18.65l-.1-.1C7.14 14.24 4 11.39 4 8.5 4 6.5 5.5 5 7.5 5c1.54 0 3.04.99 3.57 2.36h1.87C13.46 5.99 14.96 5 16.5 5 18.5 5 20 6.5 20 8.5c0 2.89-3.14 5.74-7.9 10.05M16.5 3c-1.74 0-3.41.81-4.5 2.08C10.91 3.81 9.24 3 7.5 3 4.42 3 2 5.41 2 8.5c0 3.77 3.4 6.86 8.55 11.53L12 21.35l1.45-1.32C18.6 15.36 22 12.27 22 8.5 22 5.41 19.58 3 16.5 3"/></svg></button>
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Lungo coffee</h3>
+              <p class="card__text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+              <div class="card__row"><span class="card__price">Rs. 200</span><a class="btn btn--maroon btn--sm" href="#">Order Now</a></div>
+            </div>
+          </article>
+        </li>
+        </ul>
+        <button class="slider__arrow" type="button" aria-label="Next"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+      </div>
+    </section>
+
+    <section class="beans" aria-labelledby="beans-title">
+      <img class="beans__img" src="img/beans.webp" alt="Hand pouring coffee beans from a wooden scoop, and a pile of roasted beans" width="1600" height="270" loading="lazy">
+      <div class="beans__content">
+        <h2 class="beans__title" id="beans-title">Check Out Our Best Coffee Beans</h2>
+        <a class="btn btn--dark btn--sm" href="#">Explore Our Products »</a>
+      </div>
+    </section>
+
+    <section class="section reviews" aria-labelledby="reviews-title">
+      <h2 class="section__title" id="reviews-title"><span class="section__pre">Come and Join</span>Our happy customers</h2>
+      <ul class="reviews__list">
+        <li class="review">
+          <article>
+            <header class="review__head">
+              <img class="review__avatar" src="img/avatar.webp" alt="James Smith" width="80" height="80" loading="lazy">
+              <div><h3 class="review__name">James Smith</h3><p class="review__role">Entrepreneur</p></div>
+              <p class="stars" aria-label="Rated 5 out of 5"><span aria-hidden="true">★★★★★</span></p>
+            </header>
+            <p class="review__text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.</p>
+          </article>
+        </li>
+        <li class="review review--active">
+          <article>
+            <header class="review__head">
+              <img class="review__avatar" src="img/avatar.webp" alt="James Smith" width="80" height="80" loading="lazy">
+              <div><h3 class="review__name">James Smith</h3><p class="review__role">Entrepreneur</p></div>
+              <p class="stars" aria-label="Rated 5 out of 5"><span aria-hidden="true">★★★★★</span></p>
+            </header>
+            <p class="review__text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.</p>
+          </article>
+        </li>
+        <li class="review">
+          <article>
+            <header class="review__head">
+              <img class="review__avatar" src="img/avatar.webp" alt="James Smith" width="80" height="80" loading="lazy">
+              <div><h3 class="review__name">James Smith</h3><p class="review__role">Entrepreneur</p></div>
+              <p class="stars" aria-label="Rated 5 out of 5"><span aria-hidden="true">★★★★★</span></p>
+            </header>
+            <p class="review__text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.</p>
+          </article>
+        </li>
+      </ul>
+      <div class="dots" aria-hidden="true"><span class="dot dot--on"></span><span class="dot"></span><span class="dot"></span></div>
+    </section>
+
+    <section class="newsletter" aria-labelledby="news-title">
+      <img class="newsletter__img" src="img/newsletter.webp" alt="" width="1600" height="271" loading="lazy">
+      <div class="newsletter__content">
+        <h2 class="newsletter__title" id="news-title">Join in and get 15% off!</h2>
+        <p class="newsletter__text">Subscribe to our newsletter to get 15% off discount code.</p>
+        <form class="newsletter__form" action="#">
+          <label class="visually-hidden" for="email">Email address</label>
+          <input id="email" type="email" name="email" placeholder="Email address" autocomplete="email" required>
+          <button class="btn btn--dark btn--sm" type="submit">Subscribe</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <a class="footer__logo" href="#">Coffee</a>
+      <section class="footer__col"><h2 class="footer__title">Privacy</h2><ul><li><a href="#">Terms of use</a></li><li><a href="#">Privacy policy</a></li><li><a href="#">Cookies</a></li></ul></section>
+      <section class="footer__col"><h2 class="footer__title">Services</h2><ul><li><a href="#">Shop</a></li><li><a href="#">Order ahead</a></li><li><a href="#">Menu</a></li></ul></section>
+      <section class="footer__col"><h2 class="footer__title">About us</h2><ul><li><a href="#">Find a location</a></li><li><a href="#">About us</a></li><li><a href="#">Our story</a></li></ul></section>
+      <section class="footer__col"><h2 class="footer__title">Information</h2><ul><li><a href="#">Plans &amp; pricing</a></li><li><a href="#">Sell your products</a></li><li><a href="#">Jobs</a></li></ul></section>
+      <section class="footer__col"><h2 class="footer__title">Social media</h2>
+        <ul class="social"><li><a href="#" aria-label="X">X</a></li><li><a href="#" aria-label="Instagram">◎</a></li><li><a href="#" aria-label="Facebook">f</a></li><li><a href="#" aria-label="LinkedIn">in</a></li></ul>
+      </section>
+    </div>
+  </footer>
+  <script>
+    const b = document.querySelector('.burger');
+    b.addEventListener('click', () => {
+      const open = b.getAttribute('aria-expanded') === 'true';
+      b.setAttribute('aria-expanded', String(!open));
+      document.querySelector('.nav').classList.toggle('nav--open', !open);
+    });
+  </script>
+</body>
+</html>
